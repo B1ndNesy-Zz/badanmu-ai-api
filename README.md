@@ -1,5 +1,7 @@
 # 巴旦木AI中转 | 稳定低价的大模型 API 中转站（Claude Code / Codex / Cursor 均可接入）
 
+[English](README.en.md)
+
 > 号池溯源实时公开 + 每小时智商监控不降智 + 超低倍率，新人注册送 $1 试用金。
 
 **👉 注册入口（新人试用金 + 邀请返利走这里）：https://bdm.gpt.mk/r/GUZC7A7P3CH4**
